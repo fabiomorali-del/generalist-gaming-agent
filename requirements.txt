@@ -1,0 +1,9 @@
+playwright==1.60.0
+pillow
+fastapi
+uvicorn
+numpy
+opencv-python
+torch
+transformers
+accelerate

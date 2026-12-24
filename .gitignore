@@ -1,0 +1,5 @@
+kaggle_data/
+*.whl
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,13 @@
+{
+  "id": "fabiomorali-del/gga-gemma",
+  "title": "GGA Gemma",
+  "code_file": "submission_gemma.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["generalist-gaming-agent"],
+  "kernel_sources": []
+}
